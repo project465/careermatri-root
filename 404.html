@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>CareerMatri</title>
+<script>
+(function () {
+  var p = location.pathname, rest = p + location.search + location.hash;
+  var host = p.indexOf("/result/") === 0 ? "https://kr.careermatri.com" : "https://www.careermatri.com";
+  location.replace(host + rest);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://www.careermatri.com/"></noscript>
+</head>
+<body>
+<p><a href="https://www.careermatri.com/">CareerMatri</a></p>
+</body>
+</html>
